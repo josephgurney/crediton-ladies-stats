@@ -13,10 +13,13 @@ th:first-child,td:first-child,td.l,th.l{text-align:left}th{font-size:12px;color:
 tr.me td{background:var(--hi);font-weight:600}.w{color:#1a8a3a}.d{color:#b8860b}.lo{color:var(--acc)}
 .scroll{overflow-x:auto}select{font:inherit;padding:4px;background:var(--card);color:var(--fg);border:1px solid var(--line);border-radius:6px}
 .note{color:var(--mut);font-size:12px}
+@media(max-width:600px){main{padding:12px}h1{font-size:19px}table{font-size:12.5px}th,td{padding:4px 5px}.scroll{margin:0 -12px;padding:0 12px;-webkit-overflow-scrolling:touch}
+td:first-child,th:first-child{position:sticky;left:0;background:var(--bg);z-index:1}tr.me td:first-child{background:var(--hi)}}
+.scroll{position:relative}
 .bar{display:inline-block;height:8px;background:var(--acc);border-radius:2px}
 </style></head><body><main>
 <h1>Crediton United Ladies · Devon Women's League</h1>
-<p class="note">Source: FA Full-Time, 2016-17 to 2026-27, league games only for tables (cups listed separately). Walkovers count as 3pts/0pts with no goals; void and cancelled games excluded. Clubs that renamed are merged (e.g. Signal Box / Oak Villa, Alphington / RBL Alphington, Elm United / Fusion).</p>
+<p class="note">Tip: wide tables scroll sideways. Source: FA Full-Time, 2016-17 to 2026-27, league games only for tables (cups listed separately). Walkovers count as 3pts/0pts with no goals; void and cancelled games excluded. Clubs that renamed are merged (e.g. Signal Box / Oak Villa, Alphington / RBL Alphington, Elm United / Fusion).</p>
 <h2>This season (2026-27)</h2><div class="cards" id="cards"></div>
 <h2>Form guide</h2><div id="form"></div>
 <div class="scroll"><table id="fx"></table></div>
